@@ -1,0 +1,1367 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Israt Jahan  | Full Stack Developer</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+
+:root {
+    --primary: #a78bfa;
+    --secondary: #38bdf8;
+    --dark: #080b16;
+    --card: #111827;
+    --text: #94a3b8;
+    --gradient: linear-gradient(135deg,#a78bfa,#38bdf8);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background: var(--dark);
+    color: white;
+}
+
+/* TOP NAVBAR */
+
+.top-navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    width: 100%;
+    min-height: 78px;
+    padding: 14px 7%;
+    background: rgba(13, 18, 33, 0.96);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid #1e293b;
+    z-index: 1000;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+}
+
+.logo {
+    font-size: 27px;
+    font-weight: 800;
+    color: white;
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+.logo span {
+    color: var(--primary);
+}
+
+.navbar-content {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+}
+
+.navbar-nav-custom {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.navbar-nav-custom a {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 12px;
+    color: var(--text);
+    text-decoration: none;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    transition: .3s;
+    white-space: nowrap;
+}
+
+.navbar-nav-custom a:hover,
+.navbar-nav-custom a.active {
+    color: white;
+    background: linear-gradient(90deg,#a78bfa22,#38bdf822);
+}
+
+.navbar-nav-custom a i {
+    color: var(--primary);
+}
+
+.navbar-social {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.navbar-social a {
+    color: var(--text);
+    font-size: 18px;
+    transition: .3s;
+}
+
+.navbar-social a:hover {
+    color: var(--primary);
+}
+
+.navbar-toggler-custom {
+    display: none;
+    background: transparent;
+    border: 1px solid #334155;
+    color: white;
+    border-radius: 8px;
+    padding: 8px 12px;
+    font-size: 21px;
+}
+
+/* MAIN */
+
+.main {
+    margin-left: 0;
+    padding-top: 78px;
+    overflow: hidden;
+}
+
+section {
+    padding: 100px 7%;
+    scroll-margin-top: 95px;
+}
+
+.section-title {
+    margin-bottom: 55px;
+}
+
+.section-title small {
+    color: var(--primary);
+    letter-spacing: 3px;
+    font-weight: 700;
+}
+
+.section-title h2 {
+    font-size: 36px;
+    font-weight: 800;
+    margin-top: 12px;
+}
+
+.section-title h2 span {
+    color: var(--primary);
+}
+
+.section-line {
+    width: 65px;
+    height: 4px;
+    background: var(--gradient);
+    border-radius: 10px;
+    margin-top: 15px;
+}
+
+/* HERO */
+
+.hero {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    background:
+    radial-gradient(circle at 85% 30%,#7c3aed30,transparent 30%),
+    radial-gradient(circle at 15% 80%,#0284c730,transparent 35%),
+    #080b16;
+}
+
+.hero small {
+    color: var(--secondary);
+    font-weight: 700;
+    letter-spacing: 3px;
+}
+
+.hero h1 {
+    font-size: clamp(40px,6vw,72px);
+    font-weight: 800;
+    line-height: 1.15;
+    margin: 25px 0;
+}
+
+.hero h1 span {
+    background: var(--gradient);
+    -webkit-background-clip: text;
+    color: transparent;
+}
+
+.hero h3 {
+    color: #cbd5e1;
+    font-size: 23px;
+}
+
+.hero p {
+    color: var(--text);
+    line-height: 1.9;
+    max-width: 600px;
+    margin-top: 20px;
+}
+
+.hero-img-box {
+    position: relative;
+    display: inline-block;
+}
+
+.hero-img {
+    width: 290px;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 25px;
+    border: 2px solid #a78bfa66;
+    box-shadow: 0 20px 70px #7c3aed30;
+}
+
+.hero-img-box::before {
+    content: "";
+    position: absolute;
+    inset: -15px;
+    border: 1px solid #38bdf855;
+    border-radius: 30px;
+    z-index: -1;
+}
+
+.btn-primary-custom {
+    display: inline-block;
+    padding: 14px 27px;
+    background: var(--gradient);
+    color: #080b16;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: 700;
+    border: none;
+    transition: .3s;
+}
+
+.btn-primary-custom:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 30px #a78bfa40;
+    color: #080b16;
+}
+
+.btn-secondary-custom {
+    display: inline-block;
+    padding: 13px 27px;
+    border: 1px solid #64748b;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    transition: .3s;
+}
+
+.btn-secondary-custom:hover {
+    border-color: var(--primary);
+    color: var(--primary);
+}
+
+/* ABOUT */
+
+.about-card {
+    background: var(--card);
+    border: 1px solid #1e293b;
+    padding: 30px;
+    border-radius: 15px;
+    height: 100%;
+    transition: .3s;
+}
+
+.about-card:hover {
+    transform: translateY(-6px);
+    border-color: var(--primary);
+}
+
+.about-card h4 {
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.about-card p {
+    color: var(--text);
+    line-height: 1.9;
+}
+
+.info-item {
+    padding: 12px 0;
+    border-bottom: 1px solid #263244;
+    color: var(--text);
+}
+
+.info-item strong {
+    color: white;
+}
+
+/* SKILLS */
+
+#skills {
+    background: #0d1221;
+}
+
+.skill-card {
+    background: var(--card);
+    padding: 30px;
+    border-radius: 15px;
+    border: 1px solid #1e293b;
+    height: 100%;
+}
+
+.skill-card h4 {
+    margin-bottom: 30px;
+}
+
+.skill-item {
+    margin-bottom: 25px;
+}
+
+.skill-label {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 10px;
+    font-size: 14px;
+}
+
+.skill-label span:last-child {
+    color: var(--primary);
+}
+
+.skill-bar {
+    height: 9px;
+    background: #263244;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.skill-progress {
+    height: 100%;
+    width: 0;
+    background: var(--gradient);
+    border-radius: 20px;
+    transition: width 1.5s ease;
+}
+
+/* TECHNOLOGY */
+
+.tech-item {
+    background: var(--card);
+    border: 1px solid #263244;
+    border-radius: 12px;
+    padding: 25px 10px;
+    text-align: center;
+    height: 100%;
+    transition: .3s;
+}
+
+.tech-item:hover {
+    transform: translateY(-8px);
+    border-color: var(--primary);
+}
+
+.tech-item i {
+    font-size: 35px;
+    color: var(--primary);
+    margin-bottom: 12px;
+}
+
+.tech-item h6 {
+    font-weight: 600;
+}
+
+/* EDUCATION */
+
+.timeline {
+    border-left: 2px solid #a78bfa;
+    margin-left: 12px;
+    padding-left: 30px;
+}
+
+.timeline-item {
+    position: relative;
+    background: var(--card);
+    border: 1px solid #263244;
+    border-radius: 12px;
+    padding: 25px;
+    margin-bottom: 25px;
+}
+
+.timeline-item::before {
+    content: "";
+    position: absolute;
+    width: 14px;
+    height: 14px;
+    background: var(--primary);
+    border-radius: 50%;
+    left: -38px;
+    top: 30px;
+}
+
+.timeline-item h5 {
+    font-weight: 700;
+}
+
+.timeline-item p {
+    color: var(--text);
+    margin-bottom: 0;
+}
+
+/* PROJECTS */
+
+#projects {
+    background: #0d1221;
+}
+
+.project-card {
+    background: var(--card);
+    border: 1px solid #263244;
+    border-radius: 15px;
+    overflow: hidden;
+    height: 100%;
+    transition: .4s;
+}
+
+.project-card:hover {
+    transform: translateY(-10px);
+    border-color: var(--primary);
+    box-shadow: 0 15px 35px #00000050;
+}
+
+.project-card img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+}
+
+.project-content {
+    padding: 25px;
+}
+
+.project-content h5 {
+    font-weight: 700;
+}
+
+.project-content p {
+    color: var(--text);
+    line-height: 1.8;
+    min-height: 75px;
+}
+
+.project-tag {
+    display: inline-block;
+    padding: 6px 10px;
+    margin: 3px;
+    background: #a78bfa20;
+    color: var(--primary);
+    border-radius: 5px;
+    font-size: 12px;
+}
+
+.project-link {
+    display: inline-block;
+    color: var(--secondary);
+    text-decoration: none;
+    margin-top: 15px;
+    font-weight: 700;
+}
+
+/* CONTACT */
+
+.contact-box {
+    background: var(--card);
+    border: 1px solid #263244;
+    padding: 25px;
+    border-radius: 12px;
+    height: 100%;
+    text-align: center;
+    transition: .3s;
+}
+
+.contact-box:hover {
+    border-color: var(--primary);
+    transform: translateY(-6px);
+}
+
+.contact-box i {
+    color: var(--primary);
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.contact-box p {
+    color: var(--text);
+    overflow-wrap: anywhere;
+}
+
+.form-control {
+    background: #111827;
+    border: 1px solid #263244;
+    color: white;
+    padding: 14px;
+    margin-bottom: 18px;
+}
+
+.form-control:focus {
+    background: #111827;
+    color: white;
+    border-color: var(--primary);
+    box-shadow: 0 0 0 3px #a78bfa20;
+}
+
+.form-control::placeholder {
+    color: #64748b;
+}
+
+footer {
+    padding: 25px;
+    text-align: center;
+    background: #050812;
+    color: var(--text);
+}
+
+/* RESPONSIVE NAVBAR */
+
+@media(max-width:1100px) {
+    .top-navbar {
+        padding-left: 5%;
+        padding-right: 5%;
+    }
+
+    .navbar-nav-custom {
+        gap: 2px;
+    }
+
+    .navbar-nav-custom a {
+        padding: 10px 8px;
+        font-size: 13px;
+    }
+
+    .navbar-content {
+        gap: 12px;
+    }
+}
+
+@media(max-width:991px) {
+    .top-navbar {
+        min-height: 70px;
+        padding: 12px 6%;
+    }
+
+    .navbar-toggler-custom {
+        display: block;
+    }
+
+    .navbar-content {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        padding: 15px 6% 22px;
+        background: #0d1221;
+        border-bottom: 1px solid #263244;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 14px;
+    }
+
+    .navbar-content.show {
+        display: flex;
+    }
+
+    .navbar-nav-custom {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 5px;
+    }
+
+    .navbar-nav-custom a {
+        width: 100%;
+        padding: 12px 14px;
+        font-size: 15px;
+    }
+
+    .navbar-social {
+        padding: 8px 14px 0;
+    }
+
+    .main {
+        padding-top: 70px;
+    }
+
+    section {
+        padding: 90px 6%;
+    }
+
+    .hero {
+        padding-top: 90px;
+        text-align: center;
+    }
+
+    .hero p {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .hero-img {
+        width: 220px;
+        height: 250px;
+    }
+}
+
+@media(max-width:576px) {
+    .section-title h2 {
+        font-size: 29px;
+    }
+
+    .hero h3 {
+        font-size: 19px;
+    }
+
+    .top-navbar {
+        min-height: 65px;
+    }
+
+    .main {
+        padding-top: 65px;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- RESPONSIVE TOP NAVBAR -->
+
+<header class="top-navbar">
+    <a class="logo" href="#home">Israt<span>.</span></a>
+
+    <button class="navbar-toggler-custom" id="menuBtn"
+            type="button" aria-label="Toggle navigation"
+            aria-expanded="false" aria-controls="navbarContent">
+        <i class="fas fa-bars"></i>
+    </button>
+
+    <div class="navbar-content" id="navbarContent">
+        <nav aria-label="Main navigation">
+            <ul class="navbar-nav-custom">
+                <li><a href="#home" class="active"><i class="fas fa-house"></i> Home</a></li>
+                <li><a href="#about"><i class="fas fa-user"></i> About Me</a></li>
+                <li><a href="#skills"><i class="fas fa-code"></i> Skills</a></li>
+                <li><a href="#technology"><i class="fas fa-laptop-code"></i> Technologies</a></li>
+                <li><a href="#education"><i class="fas fa-graduation-cap"></i> Education</a></li>
+                <li><a href="#projects"><i class="fas fa-folder-open"></i> Projects</a></li>
+                <li><a href="#contact"><i class="fas fa-envelope"></i> Contact</a></li>
+            </ul>
+        </nav>
+
+        <div class="navbar-social">
+            <a href="https://github.com/IsratJahan25" target="_blank" rel="noopener" aria-label="GitHub">
+                <i class="fab fa-github"></i>
+            </a>
+            <a href="mailto:israt200118@gmail.com" aria-label="Email">
+                <i class="fas fa-envelope"></i>
+            </a>
+        </div>
+    </div>
+</header>
+
+<!-- MAIN CONTENT -->
+
+<main class="main">
+
+<!-- HERO -->
+
+<section class="hero" id="home">
+
+<div class="container-fluid">
+
+<div class="row align-items-center g-5">
+
+<div class="col-lg-7">
+
+<small>HELLO, WELCOME TO MY PORTFOLIO</small>
+
+<h1>
+I'm Israt <span>Jahan</span>
+</h1>
+
+<h3>Full Stack Developer</h3>
+
+<p>
+I am passionate about building modern, responsive
+and scalable web applications. I work with C#,
+.NET, ASP.NET Core, SQL Server, JavaScript
+and modern frontend technologies.
+</p>
+
+<div class="d-flex flex-wrap gap-3 mt-4 justify-content-center justify-content-lg-start">
+
+<a href="#projects" class="btn-primary-custom">
+Explore My Work <i class="fas fa-arrow-right"></i>
+</a>
+
+<a href="Israt-CV.pdf" download class="btn-secondary-custom">
+<i class="fas fa-download"></i> Download CV
+</a>
+
+</div>
+
+</div>
+
+<div class="col-lg-5 text-center">
+
+<div class="hero-img-box">
+<img src="https://media.licdn.com/dms/image/v2/D4E03AQFzZ8FKoVGDpQ/profile-displayphoto-scale_200_200/B4EaJUEN8cG8Ac-/0/1796706724033?e=1798070400&v=beta&t=NKkrgVDQSSLxUiM0s9GxXlz2NMzdIjsizAFQ-WZUjLc">
+</div>
+
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- ABOUT -->
+
+<section id="about">
+
+<div class="section-title">
+<small>INTRODUCTION</small>
+<h2>About <span>Me</span></h2>
+<div class="section-line"></div>
+</div>
+
+<div class="row g-4">
+
+<div class="col-lg-7">
+
+<div class="about-card">
+
+<h4><i class="fas fa-user-tie text-info"></i> Professional Profile</h4>
+
+<p>
+I am an aspiring Full Stack Developer interested
+in designing and developing modern software
+applications and web solutions.
+</p>
+
+<p>
+My technical interests include C#, .NET,
+ASP.NET Core, SQL Server, Entity Framework,
+JavaScript, HTML, CSS and Bootstrap.
+</p>
+
+<p>
+I enjoy solving programming problems,
+learning new technologies and building
+practical software projects.
+</p>
+
+<p>
+My goal is to grow as a professional software
+developer and contribute to meaningful projects.
+</p>
+
+</div>
+
+</div>
+
+<div class="col-lg-5">
+
+<div class="about-card">
+
+<h4><i class="fas fa-address-card text-info"></i> Profile Details</h4>
+
+<div class="info-item">
+<strong>Name:</strong> Israt Jahan
+</div>
+
+<div class="info-item">
+<strong>Profession:</strong> Full Stack Developer
+</div>
+
+<div class="info-item">
+<strong>Location:</strong> Dhaka, Bangladesh
+</div>
+
+<div class="info-item">
+<strong>Education:</strong> BSS, Economics
+</div>
+
+<div class="info-item">
+<strong>GitHub:</strong> IsratJahan25
+</div>
+
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- SKILLS -->
+
+<section id="skills">
+
+<div class="section-title">
+<small>MY EXPERTISE</small>
+<h2>Technical <span>Skills</span></h2>
+<div class="section-line"></div>
+</div>
+
+<div class="row g-4">
+
+<div class="col-lg-6">
+<div class="skill-card">
+
+<h4>Frontend Development</h4>
+
+<div class="skill-item">
+<div class="skill-label">
+<span>HTML5</span><span>Learning</span>
+</div>
+<div class="skill-bar">
+<div class="skill-progress" data-width="85%"></div>
+</div>
+</div>
+
+<div class="skill-item">
+<div class="skill-label">
+<span>CSS3</span><span>Learning</span>
+</div>
+<div class="skill-bar">
+<div class="skill-progress" data-width="80%"></div>
+</div>
+</div>
+
+<div class="skill-item">
+<div class="skill-label">
+<span>JavaScript</span><span>Learning</span>
+</div>
+<div class="skill-bar">
+<div class="skill-progress" data-width="70%"></div>
+</div>
+</div>
+
+<div class="skill-item">
+<div class="skill-label">
+<span>Bootstrap</span><span>Learning</span>
+</div>
+<div class="skill-bar">
+<div class="skill-progress" data-width="80%"></div>
+</div>
+</div>
+
+</div>
+</div>
+
+<div class="col-lg-6">
+<div class="skill-card">
+
+<h4>Backend Development</h4>
+
+<div class="skill-item">
+<div class="skill-label">
+<span>C# .NET</span><span>Learning</span>
+</div>
+<div class="skill-bar">
+<div class="skill-progress" data-width="80%"></div>
+</div>
+</div>
+
+<div class="skill-item">
+<div class="skill-label">
+<span>ASP.NET Core</span><span>Learning</span>
+</div>
+<div class="skill-bar">
+<div class="skill-progress" data-width="75%"></div>
+</div>
+</div>
+
+<div class="skill-item">
+<div class="skill-label">
+<span>SQL Server</span><span>Learning</span>
+</div>
+<div class="skill-bar">
+<div class="skill-progress" data-width="80%"></div>
+</div>
+</div>
+
+<div class="skill-item">
+<div class="skill-label">
+<span>Entity Framework</span><span>Learning</span>
+</div>
+<div class="skill-bar">
+<div class="skill-progress" data-width="65%"></div>
+</div>
+</div>
+
+</div>
+</div>
+
+</div>
+</section>
+
+<!-- TECHNOLOGIES -->
+
+<section id="technology">
+
+<div class="section-title">
+<small>MY TOOLKIT</small>
+<h2>Technologies I <span>Use</span></h2>
+<div class="section-line"></div>
+</div>
+
+<div class="row g-3" id="technologyList"></div>
+
+</section>
+
+<!-- EDUCATION -->
+
+<section id="education">
+
+<div class="section-title">
+<small>MY JOURNEY</small>
+<h2>Education <span>Background</span></h2>
+<div class="section-line"></div>
+</div>
+
+<div class="timeline">
+
+<div class="timeline-item">
+<h5>BSS in Economics</h5>
+<p>National University</p>
+<p>2023</p>
+</div>
+
+<div class="timeline-item">
+<h5>Higher Secondary Certificate</h5>
+<p>Lakshmipur Govt. Girls College</p>
+<p>2019</p>
+</div>
+
+<div class="timeline-item">
+<h5>Secondary School Certificate</h5>
+<p>Dalal Bazar N.K High School</p>
+<p>2017</p>
+</div>
+
+</div>
+</section>
+
+<!-- PROJECTS -->
+
+<section id="projects">
+
+<div class="section-title">
+<small>MY WORK</small>
+<h2>Recent <span>Projects</span></h2>
+<div class="section-line"></div>
+</div>
+
+<div class="row g-4" id="projects-container"></div>
+
+</section>
+
+<!-- CONTACT -->
+
+<section id="contact">
+
+<div class="section-title">
+<small>GET IN TOUCH</small>
+<h2>Contact <span>Me</span></h2>
+<div class="section-line"></div>
+<p style="color:var(--text)">
+Have a project in mind? Let's work together.
+</p>
+</div>
+
+
+
+<div class="row g-4 mb-5">
+
+    <!-- WhatsApp -->
+    <div class="col-md-6 col-lg-3">
+        <a href="https://wa.me/01755972225"
+           target="_blank"
+           rel="noopener noreferrer"
+           class="text-decoration-none">
+
+            <div class="contact-box">
+                <i class="fab fa-whatsapp"></i>
+                <h5>WhatsApp</h5>
+                <p>Chat With Me</p>
+            </div>
+
+        </a>
+    </div>
+
+    <!-- GitHub -->
+    <div class="col-md-6 col-lg-3">
+        <a href="https://github.com/IsratJahan25"
+           target="_blank"
+           rel="noopener noreferrer"
+           class="text-decoration-none">
+
+            <div class="contact-box">
+                <i class="fab fa-github"></i>
+                <h5>GitHub</h5>
+                <p>View My Projects</p>
+            </div>
+
+        </a>
+    </div>
+
+    <!-- LinkedIn -->
+    <div class="col-md-6 col-lg-3">
+        <a href="https://www.linkedin.com/in/is-israt-jahan-69b012266/"
+           target="_blank"
+           rel="noopener noreferrer"
+           class="text-decoration-none">
+
+            <div class="contact-box">
+                <i class="fab fa-linkedin"></i>
+                <h5>LinkedIn</h5>
+                <p>Connect With Me</p>
+            </div>
+
+        </a>
+    </div>
+
+    <!-- Email -->
+    <div class="col-md-6 col-lg-3">
+        <a href="mailto:israt200118@gmail.com"
+           class="text-decoration-none">
+
+            <div class="contact-box">
+                <i class="fas fa-envelope"></i>
+                <h5>Email</h5>
+                <p>Send Me an Email</p>
+            </div>
+
+        </a>
+    </div>
+
+</div>
+
+<div class="col-md-6 col-lg-3">
+        <!-- <a href="mailto:israt200118@gmail.com" -->
+           <!-- class="text-decoration-none"> -->
+
+            <div class="contact-box">
+                <i class="fas fa-envelope"></i>
+                <h5>Location</h5>
+                <p>Dhaka, Bangladesh</p>
+            </div>
+
+        </a>
+    </div>
+
+</div>
+
+
+<!-- <div class="col-md-6">
+<div class="contact-box">
+<i class="fas fa-location-dot"></i>
+<h5>Location</h5>
+<p>Dhaka, Bangladesh</p>
+</div>
+</div> -->
+
+</div>
+
+<div class="row justify-content-center">
+
+<div class="col-lg-8">
+
+<form id="contactForm">
+
+<input type="text" class="form-control"
+id="name" placeholder="Your Name" required>
+
+<input type="email" class="form-control"
+id="email" placeholder="Your Email" required>
+
+<input type="text" class="form-control"
+id="subject" placeholder="Subject" required>
+
+<textarea class="form-control"
+id="message" rows="5"
+placeholder="Write your message..." required></textarea>
+
+<button type="submit" class="btn-primary-custom">
+Send Message <i class="fas fa-paper-plane"></i>
+</button>
+
+</form>
+
+</div>
+</div>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+
+<p>© 2026 Israt Jahan. All Rights Reserved.</p>
+
+<p>Designed & Developed by Israt Jahan</p>
+
+</footer>
+
+</main>
+
+<script>
+
+// TECHNOLOGY DATA
+
+const technologies = [
+    {name:"HTML5",icon:"fab fa-html5"},
+    {name:"CSS3",icon:"fab fa-css3-alt"},
+    {name:"JavaScript",icon:"fab fa-js"},
+    {name:"Bootstrap",icon:"fab fa-bootstrap"},
+    {name:"C# .NET",icon:"fas fa-code"},
+    {name:"ASP.NET Core",icon:"fas fa-server"},
+    {name:"SQL Server",icon:"fas fa-database"},
+    {name:"GitHub",icon:"fab fa-github"},
+    {name:"React",icon:"fab fa-react"},
+    {name:"Angular",icon:"fab fa-angular"},
+    {name:"Node.js",icon:"fab fa-node-js"},
+    {name:"Visual Studio",icon:"fas fa-laptop-code"}
+];
+
+const techContainer =
+document.getElementById("technologyList");
+
+techContainer.innerHTML = technologies.map(tech => `
+    <div class="col-6 col-md-4 col-lg-3">
+        <div class="tech-item">
+            <i class="${tech.icon}"></i>
+            <h6>${tech.name}</h6>
+        </div>
+    </div>
+`).join("");
+
+
+// PROJECT DATA
+
+const projects = [
+
+{
+    title:"Bank Management System",
+    desc:"A database project for managing Customers, Accounts, Cash Deposit/withdraw, Audit logs and Metarnity Benifit Account.",
+    image:"picture.jpeg.jpeg",
+    tech:["SQL Server","Stored Procedures","Database"],
+    link:"https://github.com/IsratJahan25/SQL-Project"
+},
+
+{
+    title:" Smart Electricity Bill Management System",
+    desc:"A C# console application for managing Customers, Bill, Metter and Payment.",
+    image:"picture1.jpeg.jpeg",
+    tech:["C#","OOP","Collections"],
+    link:"https://github.com/IsratJahan25/C-Project"
+},
+
+{
+    title:"Al Lamiya Overseas",
+    desc:"An object-oriented application for managing car and motorcycle information.",
+    image:"picture2.jpeg.jpeg",
+    tech:["C#","SQL","HTML","CSS"],
+    link:"https://github.com/IsratJahan25/AL-Lamiya-Overseas"
+},
+
+{
+    title:"Personal Portfolio",
+    desc:"A responsive personal portfolio showcasing skills, education and projects.",
+    image:"picture4.jpeg.png",
+    tech:["HTML","CSS","JavaScript"],
+    link:"https://github.com/IsratJahan25/portfolio"
+},
+{
+    title:"E-Book",
+    desc:"A complete guide to Computer fundamental & Modern Programming Technology.",
+    image:"picture3.jpeg.png",
+    tech:["HTML","CSS","JavaScript"],
+    link:"https://github.com/IsratJahan25/E-Book"
+}
+
+];
+
+
+// DYNAMIC PROJECT DISPLAY
+
+const projectContainer =
+document.getElementById("projects-container");
+
+projectContainer.innerHTML = projects.map(project => `
+
+    <div class="col-lg-6 col-xl-4">
+
+        <div class="project-card">
+
+            <img src="${project.image}"
+                 alt="${project.title}"
+                 loading="lazy">
+
+            <div class="project-content">
+
+                <h5>${project.title}</h5>
+
+                <p>${project.desc}</p>
+
+                <div>
+                    ${project.tech.map(item =>
+                        `<span class="project-tag">${item}</span>`
+                    ).join("")}
+                </div>
+
+                <a href="${project.link}"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="project-link">
+                   View Project
+                   <i class="fas fa-arrow-right"></i>
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+`).join("");
+
+
+// SKILL ANIMATION
+
+const skillObserver = new IntersectionObserver(entries => {
+
+    entries.forEach(entry => {
+
+        if(entry.isIntersecting) {
+
+            const bars =
+            entry.target.querySelectorAll(".skill-progress");
+
+            bars.forEach(bar => {
+                bar.style.width = bar.dataset.width;
+            });
+
+            skillObserver.unobserve(entry.target);
+        }
+
+    });
+
+},{threshold:0.3});
+
+document.querySelectorAll(".skill-card").forEach(card => {
+    skillObserver.observe(card);
+});
+
+
+// RESPONSIVE NAVBAR TOGGLE
+
+const navbarContent = document.getElementById("navbarContent");
+const menuBtn = document.getElementById("menuBtn");
+const menuIcon = menuBtn.querySelector("i");
+
+menuBtn.addEventListener("click", () => {
+    const isOpen = navbarContent.classList.toggle("show");
+    menuBtn.setAttribute("aria-expanded", isOpen);
+    menuIcon.classList.toggle("fa-bars", !isOpen);
+    menuIcon.classList.toggle("fa-xmark", isOpen);
+});
+
+// NAVIGATION ACTIVE LINK
+
+const navLinks = document.querySelectorAll(".navbar-nav-custom a");
+
+navLinks.forEach(link => {
+    link.addEventListener("click", () => {
+        navLinks.forEach(item => item.classList.remove("active"));
+        link.classList.add("active");
+
+        navbarContent.classList.remove("show");
+        menuBtn.setAttribute("aria-expanded", "false");
+        menuIcon.classList.add("fa-bars");
+        menuIcon.classList.remove("fa-xmark");
+    });
+});
+
+// Update active navigation item while scrolling
+
+const pageSections = document.querySelectorAll("main section[id]");
+
+window.addEventListener("scroll", () => {
+    let currentSection = "home";
+
+    pageSections.forEach(section => {
+        if (window.scrollY >= section.offsetTop - 150) {
+            currentSection = section.id;
+        }
+    });
+
+    navLinks.forEach(link => {
+        link.classList.toggle(
+            "active",
+            link.getAttribute("href") === `#${currentSection}`
+        );
+    });
+});
+
+// CONTACT FORM DEMO
+
+document.getElementById("contactForm")
+.addEventListener("submit", function(e) {
+
+    e.preventDefault();
+
+    const name =
+    document.getElementById("name").value;
+
+    const subject =
+    document.getElementById("subject").value;
+
+    const message =
+    document.getElementById("message").value;
+
+    const email =
+    document.getElementById("email").value;
+
+    const mailto =
+    `mailto:israt200118@gmail.com?subject=${
+        encodeURIComponent(subject)
+    }&body=${
+        encodeURIComponent(
+            "Name: "+name+
+            "\nEmail: "+email+
+            "\n\n"+message
+        )
+    }`;
+
+    window.location.href = mailto;
+
+});
+
+</script>
+
+</body>
+</html>
